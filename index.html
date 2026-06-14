@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Realistic Page Flip Book Reader</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="book-container">
+        <div class="book-shadow">
+            <div id="flipbook">
+                <!-- Pages will be injected dynamically by JavaScript -->
+            </div>
+            <div class="controls">
+                <button class="ctrl-btn" id="prevPageBtn">◀ Previous</button>
+                <button class="ctrl-btn" id="nextPageBtn">Next ▶</button>
+            </div>
+            <div class="footer-note">
+                ✨ Drag corners with your finger — every flip triggers a realistic paper sound
+            </div>
+        </div>
+    </div>
+
+    <!-- Libraries: jQuery + turn.js -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/4.1.0/turn.min.js"></script>
+    <!-- Main script -->
+    <script src="script.js"></script>
+</body>
+</html>
